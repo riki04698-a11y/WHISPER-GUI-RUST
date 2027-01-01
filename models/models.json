@@ -1,0 +1,27 @@
+{
+  "whisper_cpp": {
+    "description": "whisper.cpp quantized models (ggml)",
+    "base_url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main",
+    "models": [
+      { "name": "tiny", "file": "ggml-tiny.bin", "size_mb": 75, "lang": "multilingual" },
+      { "name": "base", "file": "ggml-base.bin", "size_mb": 142, "lang": "multilingual" },
+      { "name": "small", "file": "ggml-small.bin", "size_mb": 466, "lang": "multilingual" },
+      { "name": "medium", "file": "ggml-medium.bin", "size_mb": 1500, "lang": "multilingual" },
+      { "name": "large-v3", "file": "ggml-large-v3.bin", "size_mb": 2940, "lang": "multilingual" },
+      { "name": "large-v3-turbo", "file": "ggml-large-v3-turbo.bin", "size_mb": 1500, "lang": "multilingual" }
+    ]
+  },
+  "openai_whisper": {
+    "description": "OpenAI Whisper models (.pt)",
+    "base_url": "https://openaipublic.azureedge.net/main/whisper",
+    "models": [
+      { "name": "tiny", "file": "tiny.pt", "size_mb": 75, "lang": "multilingual" },
+      { "name": "base", "file": "base.pt", "size_mb": 142, "lang": "multilingual" },
+      { "name": "small", "file": "small.pt", "size_mb": 466, "lang": "multilingual" },
+      { "name": "medium", "file": "medium.pt", "size_mb": 1500, "lang": "multilingual" },
+      { "name": "large-v1", "file": "large-v1.pt", "size_mb": 2940, "lang": "multilingual" },
+      { "name": "large-v2", "file": "large-v2.pt", "size_mb": 2940, "lang": "multilingual" },
+      { "name": "large-v3", "file": "large-v3.pt", "size_mb": 2940, "lang": "multilingual" }
+    ]
+  }
+}

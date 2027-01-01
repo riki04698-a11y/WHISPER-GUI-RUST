@@ -1,0 +1,42 @@
+[package]
+name = "whisper-gui"
+version = "0.1.0"
+edition = "2021"
+description = "Local, offline Whisper transcription GUI with multiple backends"
+authors = ["Whisper GUI Contributors"]
+license = "MIT"
+repository = "https://github.com/whisper-gui/whisper-gui"
+keywords = ["whisper", "transcription", "speech-to-text", "gui", "egui", "offline"]
+categories = ["gui", "multimedia", "audio"]
+
+[dependencies]
+eframe = "0.29"
+egui = "0.29"
+whisper-rs = "0.9"
+hound = "3.4"
+which = "6.0"
+walkdir = "2.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.11", features = ["blocking"] }
+flate2 = "1"
+tar = "0.4"
+anyhow = "1"
+log = "0.4"
+env_logger = "0.11"
+clap = { version = "4", features = ["derive"] }
+directories = "5"
+ctrlc = "3"
+
+[target.'cfg(target_os = "windows")'.dependencies]
+windows-sys = { version = "0.52", features = ["Win32_Foundation", "Win32_System_LibraryLoader", "Win32_System_SystemServices"] }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+
+[[bin]]
+name = "whisper-gui"
+path = "src/main.rs"
